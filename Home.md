@@ -1,1 +1,1 @@
-Welcome to the Cutpurse wiki!
+Welcome to the Scambuster wiki!
