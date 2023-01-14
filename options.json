@@ -8,8 +8,9 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "User-Info_Installation.md",
-      "User-info_Choosing_a_provider_list.md",
+      "User-info_Installation.md",
+      "User-info_Configuring-Scambuster.md",
+      "Provider-info.md",
       "Provider-info_Creating-your-extention-addon.md",
       "Provider-info_Configuring-your-provider.md",
       "Provider-info_Configuring-your-list.md"
