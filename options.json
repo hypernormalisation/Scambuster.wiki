@@ -14,7 +14,9 @@
       "Provider-info.md",
       "Provider-info_Creating-your-extention-addon.md",
       "Provider-info_Configuring-your-provider.md",
-      "Provider-info_Configuring-your-list.md"
+      "Provider-info_Configuring-your-list.md",
+      "Provider-info_Packaging-and-releasing.md",
+      "Roadmap.md"
     ]
   },
   "separator": "_",
