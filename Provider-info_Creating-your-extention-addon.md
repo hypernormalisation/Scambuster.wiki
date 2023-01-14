@@ -1,4 +1,4 @@
-### Step 1: Fork the Scambuster test repository
+### Step 1: Fork the Scambuster example repository
 
 The first step is to make a fork of the repository at:
 - https://github.com/hypernormalisation/Scambuster-ExampleProvider
@@ -10,7 +10,7 @@ Call the repository something like `Scambuster-[somename]` where `[somename]` is
 It may be worth familiarising yourself with the TOC format before proceeding:
 - https://wowpedia.fandom.com/wiki/TOC_format
 
-The requirements on a WoW addon is that the parent addon folder, the .toc filename, and the addon name inside the .toc file *should all share the same name*.
+The requirements on a WoW addon specify that the parent addon folder, the .toc filename, and the addon name inside the .toc file *should all share the same name*.
 
 As an example, for the Golemagg discord, our extension addon and its .toc file are located in the user's install like so:
 

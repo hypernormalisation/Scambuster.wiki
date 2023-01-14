@@ -16,4 +16,7 @@ The fields are explained in the example addon, and also below:
 - `my_realm`: the name of your realm as the WoW API expects.
 - `my_description`: a description of your organisation and the list you are providing.
 - `my_url`: the url where people can find your organisation, usually your discord.
-- 
+
+This very file is separate from your list data to allow for easier list automation with Discord bots etc.
+
+Now your provider settings are configured, it's time to move onto [constructing and curating your list](Provider-info_Configuring-your-list).
