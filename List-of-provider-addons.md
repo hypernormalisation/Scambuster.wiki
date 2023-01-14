@@ -1,5 +1,5 @@
 # Golemagg Discord
-https://user-images.githubusercontent.com/52763122/212466020-0d9d8433-098e-4d06-81f9-db1316996f87.mp4
+![Golemagg_Banner](https://user-images.githubusercontent.com/52763122/212466104-d2342ac6-5cfd-481b-935d-ff57fddc5f98.gif)
 
 The Golemagg Discord curates a list of scammers. You can find their discord at:
 https://discord.gg/golemagg
