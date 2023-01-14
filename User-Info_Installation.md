@@ -5,7 +5,7 @@ The main Scambuster addon contains the framework to compile provider lists into 
 It is recommended to install this addon via Curseforge:
 - https://www.curseforge.com/wow/addons/scambuster
 
-This way if you use the Curse client to manage your addons, the framework will be updated as approriate.
+This way if you use the Curse client to manage your addons, the framework will be updated as appropriate.
 
 ## Manual Install
 The addon can also be manually installed to your game addon folder by downloading and extracting the latest release on the repository page:
