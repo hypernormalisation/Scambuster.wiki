@@ -38,3 +38,5 @@ The important things are that Scambuster is included as a dependency, and that t
 The line
 ```## X-Curse-Project-ID: 809313```
 is used by the Bigwigs Packager to automatically publish the list to Curse, and contains the Curse project ID for the Golemagg addon. We'll cover that kind of automation later, but if you don't intend to use the packager you can safely leave it out.
+
+With that completed, we'll move onto [configuring your provider settings](Provider-info_Configuring-your-provider).
