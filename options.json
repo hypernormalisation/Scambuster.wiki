@@ -1,0 +1,23 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "![scambusters](https://user-images.githubusercontent.com/52763122/212459976-355a11cb-6a9f-40fa-bb5c-06c7da505a75.png)\n\n{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "User-Info_Installation.md",
+      "User-info_Choosing_a_provider_list.md",
+      "Provider-info_Creating-your-extention-addon.md",
+      "Provider-info_Configuring-your-provider.md",
+      "Provider-info_Configuring-your-list.md"
+    ]
+  },
+  "separator": "_",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
