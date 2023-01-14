@@ -16,4 +16,4 @@ On its own, the Scambuster addon will do nothing. The addon requires scammer dat
 
 You can see the available provider addons in Curse by searching the addon collection for `Scambuster`.
 
-An inexhaustive list of provider addons is also available at [the provider list page](List-of-provider-addons.md).
+An inexhaustive list of provider addons is also available at [the provider list page](List-of-provider-addons).
