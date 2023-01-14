@@ -1,6 +1,9 @@
 Welcome to the Scambuster wiki!
 
-This wiki contains instructions for Users to install and configure the addon, as well as instructions for Providers to create and curate their own scammer lists.
+## Quick Links
+
+- For installation innstructions see [Installation](User-info_Installation).
+- For a list of Provider data addons see [List of Provider addons](List-of-provider-addons).
 
 ## About
 
