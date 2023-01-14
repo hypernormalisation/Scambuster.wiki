@@ -3,3 +3,4 @@
 Welcome to the Scambuster wiki!
 
 This wiki contains instructions for Users to install and configure the addon, and instructions for Providers to create and curate their own lists.
+

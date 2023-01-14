@@ -4,6 +4,7 @@
   * User info
     * [Installation](./User-info_Installation)
     * [Configuring Scambuster](./User-info_Configuring-Scambuster)
+  * [List of provider addons](./List-of-provider-addons)
   * [Provider info](./Provider-info)
     * [Creating your extention addon](./Provider-info_Creating-your-extention-addon)
     * [Configuring your provider](./Provider-info_Configuring-your-provider)
