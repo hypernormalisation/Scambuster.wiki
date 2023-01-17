@@ -5,6 +5,7 @@ As an example here is the file for the Golemagg Discord extension:
 
 ```lua
 local _, t = ...
+t.my_name = "Golemagg Discord Blocklist"
 t.my_provider = "Golemagg Discord"
 t.my_realm = "Golemagg"
 t.my_description = "Cutpurse list of scammers curated by the Golemagg discord."
