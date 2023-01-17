@@ -13,6 +13,7 @@ t.my_url = "https://discord.gg/golemagg"
 ```
 
 The fields are explained in the example addon, and also below:
+- `my_name`: the name of your list.
 - `my_provider`: the name of the organisation providing the extension.
 - `my_realm`: the name of your realm as the WoW API expects.
 - `my_description`: a description of your organisation and the list you are providing.
